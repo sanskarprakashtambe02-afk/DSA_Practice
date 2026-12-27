@@ -38,6 +38,7 @@ My dsa practice in C++
 | [2942-find-words-containing-character](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2942-find-words-containing-character) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3894-traffic-signal-color](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3941-password-strength) |
 ## Greedy
 |  |
@@ -66,6 +67,7 @@ My dsa practice in C++
 | [3871-count-commas-in-range-ii](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -159,6 +161,7 @@ My dsa practice in C++
 | [0415-add-strings](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0415-add-strings) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3894-traffic-signal-color](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
