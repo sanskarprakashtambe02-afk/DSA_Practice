@@ -45,6 +45,7 @@ My dsa practice in C++
 | ------- |
 | [1338-reduce-array-size-to-the-half](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1338-reduce-array-size-to-the-half) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1710-maximum-units-on-a-truck](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1710-maximum-units-on-a-truck) |
 | [2697-lexicographically-smallest-palindrome](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2697-lexicographically-smallest-palindrome) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Math
@@ -89,6 +90,7 @@ My dsa practice in C++
 | [1338-reduce-array-size-to-the-half](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1338-reduce-array-size-to-the-half) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1710-maximum-units-on-a-truck](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1710-maximum-units-on-a-truck) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2446-determine-if-two-events-have-conflict) |
@@ -138,6 +140,7 @@ My dsa practice in C++
 | [0973-k-closest-points-to-origin](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0973-k-closest-points-to-origin) |
 | [1338-reduce-array-size-to-the-half](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1338-reduce-array-size-to-the-half) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1710-maximum-units-on-a-truck](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1710-maximum-units-on-a-truck) |
 | [2465-number-of-distinct-averages](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2465-number-of-distinct-averages) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 ## Dynamic Programming
