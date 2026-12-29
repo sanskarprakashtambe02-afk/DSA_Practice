@@ -64,6 +64,7 @@ My dsa practice in C++
 | [0973-k-closest-points-to-origin](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0973-k-closest-points-to-origin) |
 | [0989-add-to-array-form-of-integer](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0989-add-to-array-form-of-integer) |
 | [1037-valid-boomerang](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1037-valid-boomerang) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -91,6 +92,7 @@ My dsa practice in C++
 | [0973-k-closest-points-to-origin](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0973-k-closest-points-to-origin) |
 | [0989-add-to-array-form-of-integer](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0989-add-to-array-form-of-integer) |
 | [1037-valid-boomerang](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1037-valid-boomerang) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1338-reduce-array-size-to-the-half](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1338-reduce-array-size-to-the-half) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1679-max-number-of-k-sum-pairs) |
