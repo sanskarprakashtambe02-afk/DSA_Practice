@@ -68,6 +68,7 @@ My dsa practice in C++
 | [1037-valid-boomerang](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1037-valid-boomerang) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1323-maximum-69-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -187,6 +188,7 @@ My dsa practice in C++
 |  |
 | ------- |
 | [0136-single-number](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0136-single-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Matrix
 |  |
 | ------- |
