@@ -31,6 +31,7 @@ My dsa practice in C++
 | [0940-distinct-subsequences-ii](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1108-defanging-an-ip-address) |
+| [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
