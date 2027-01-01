@@ -32,6 +32,7 @@ My dsa practice in C++
 | [1021-remove-outermost-parentheses](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1108-defanging-an-ip-address) |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
+| [1528-shuffle-string](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1528-shuffle-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
@@ -102,6 +103,7 @@ My dsa practice in C++
 | [1338-reduce-array-size-to-the-half](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1338-reduce-array-size-to-the-half) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1528-shuffle-string](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1528-shuffle-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1710-maximum-units-on-a-truck](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1710-maximum-units-on-a-truck) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
