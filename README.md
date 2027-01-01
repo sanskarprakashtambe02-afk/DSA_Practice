@@ -205,12 +205,14 @@ My dsa practice in C++
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0374-guess-number-higher-or-lower) |
 ## Backtracking
 |  |
