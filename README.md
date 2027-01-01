@@ -34,6 +34,7 @@ My dsa practice in C++
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1528-shuffle-string](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1528-shuffle-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2194-cells-in-a-range-on-an-excel-sheet) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/2446-determine-if-two-events-have-conflict) |
