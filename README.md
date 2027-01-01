@@ -191,6 +191,7 @@ My dsa practice in C++
 |  |
 | ------- |
 | [0136-single-number](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0191-number-of-1-bits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Matrix
@@ -258,6 +259,7 @@ My dsa practice in C++
 ## Divide and Conquer
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/sanskarprakashtambe02-afk/DSA_Practice/tree/master/0973-k-closest-points-to-origin) |
 ## Heap (Priority Queue)
